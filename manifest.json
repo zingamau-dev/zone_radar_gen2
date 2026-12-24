@@ -1,19 +1,22 @@
 {
   "id": "zone_radar_gen2",
   "name": "Zone Radar",
-  "version": "1.2.0",
+  "version": "2.1.1",
   "api": 2,
   "games": [
-    "gen2"
+    "gen1",
+    "gen2",
+    "gen3"
   ],
   "entry": "main.lua",
   "profile": "content",
   "category": "TOOL",
   "game_version": ">=0.0.0-0 <2.0.0",
   "priority": 100,
+  "permissions": ["engine_internals"],
   "dependencies": [],
   "optional_dependencies": [],
   "conflicts": [],
-  "description": "Adds a Zone Radar to the START menu to check wild grass, cave, and surfing encounters and levels for the current map in real-time.",
+  "description": "Adds a Zone Radar to the START menu to check the wild encounters, odds and levels of the current map. Gen 1 and 2: grass, caves and Surf. Gen 3: also Dive, fishing and Rock Smash, plus an OWN mark on species you already caught.",
   "github": "zingamau-dev/zone_radar_gen2"
 }
