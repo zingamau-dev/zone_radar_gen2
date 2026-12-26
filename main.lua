@@ -1,6 +1,6 @@
 local mod = ...
 
--- Zone Radar 2.1.1
+-- Zone Radar 2.1.2
 -- Gen 1 and Gen 3 are handled first and return. Everything below those two
 -- blocks is the Gen 2 radar.
 if mod.generation == 1 then
@@ -199,6 +199,9 @@ if mod.generation == 3 then
       id = "zone_radar",
       label = "RADAR",
       onSelect = function(liveGame, session)
+        -- Another mod's menu entry can make the engine call this one with no
+        -- arguments, so the running game is asked directly.
+        session = session or require("src.core.game3.runtime").getSession()
         local text
         local ok, err = pcall(function() text = radarText(session) end)
         if not ok then

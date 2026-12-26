@@ -10,6 +10,7 @@ return {
       "Contextual scanning: automatically reads water tables when surfing, and grass/cave tables when walking"
     },
     changed = {
+      "[2.1.2] Fixed an error on Gen 3 when another mod also adds entries to the START menu",
       "[2.1.1] Shortened the START menu entry to RADAR so it fits the Gen 2 menu",
       "[2.1.0] Added Gen 1 support",
       "[2.0.0] Added Gen 3 support; the Gen 2 radar is unchanged",

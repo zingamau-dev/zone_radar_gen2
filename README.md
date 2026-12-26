@@ -2,7 +2,7 @@
 
 ### A Real-Time Contextual Encounter Diagnostic Tool for Pokémon Gen 1, Gen 2 and Gen 3 Recomp
 
-**Version:** 2.1.1
+**Version:** 2.1.2
 
 Zone Radar is a lightweight utility mod that allows you to check the wild encounters of your current location directly from your START menu. It dynamically reads the engine's encounter tables, adapting to the current map, your active movement state (Walking vs. Surfing), and the active time of day.
 
@@ -39,7 +39,7 @@ Not shown: roaming Pokémon, mass outbreaks and Feebas spots.
 
 ## Installation
 
-Download `zone_radar_gen2-2.1.1.zip` from the [Releases](https://github.com/zingamau-dev/zone_radar_gen2/releases) page, then in the game:
+Download `zone_radar_gen2-2.1.2.zip` from the [Releases](https://github.com/zingamau-dev/zone_radar_gen2/releases) page, then in the game:
 
 **Launcher → MODS → Import mod .zip**, or in a running game
 **START → MODS → Import mod .zip**.
